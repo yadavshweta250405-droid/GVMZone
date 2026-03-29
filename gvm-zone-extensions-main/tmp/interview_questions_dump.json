@@ -1,0 +1,86 @@
+[
+  {
+    "id": "f66e20d5-a14b-4b70-bc90-afc0d52a1e1a",
+    "category": "HR Interview",
+    "question": "Tell me about yourself and your background.",
+    "author_id": null,
+    "created_at": 1772362788000
+  },
+  {
+    "id": "8453c6fd-7a5b-47ab-9f78-8530b2072206",
+    "category": "HR Interview",
+    "question": "What are your greatest strengths?",
+    "author_id": null,
+    "created_at": 1772362788000
+  },
+  {
+    "id": "2f7c1aeb-e5c5-417f-8f5f-e110043cc8b3",
+    "category": "HR Interview",
+    "question": "Describe a challenging project you worked on.",
+    "author_id": null,
+    "created_at": 1772362788000
+  },
+  {
+    "id": "61231259-c37e-4021-a903-75e9b09f7f22",
+    "category": "HR Interview",
+    "question": "Where do you see yourself in 5 years?",
+    "author_id": null,
+    "created_at": 1772362788000
+  },
+  {
+    "id": "1686afab-128e-4209-99f2-1f2fea51b4a1",
+    "category": "HR Interview",
+    "question": "Why do you want to join our company?",
+    "author_id": null,
+    "created_at": 1772362788000
+  },
+  {
+    "id": "234a7606-7b7d-42a9-a0b0-b80155b2eb95",
+    "category": "Technical Interview",
+    "question": "Explain the difference between a process and a thread.",
+    "author_id": null,
+    "created_at": 1772362788000
+  },
+  {
+    "id": "eace89ec-52dc-4fb2-9129-761c418b8acd",
+    "category": "Technical Interview",
+    "question": "What is the time complexity of quicksort?",
+    "author_id": null,
+    "created_at": 1772362788000
+  },
+  {
+    "id": "e4e7385b-bf0b-422d-8618-20ca269c06bd",
+    "category": "Aptitude",
+    "question": "If 5 machines take 5 minutes to make 5 widgets, how long would it take 100 machines to make 100 widgets?",
+    "author_id": null,
+    "created_at": 1772362788000
+  },
+  {
+    "id": "9c09479a-46f4-4193-88c5-37c07d233d20",
+    "category": "Company Specific",
+    "question": "What are Amazon's Leadership Principles?",
+    "author_id": null,
+    "created_at": 1772362788000
+  },
+  {
+    "id": "106690a7-6521-401c-97e7-3c9cc5f86c9d",
+    "category": "Company Specific",
+    "question": "What you know about our company?",
+    "author_id": "337a836d-5db6-4cb6-aa29-d212cd339434",
+    "created_at": 1773736596711
+  },
+  {
+    "id": "b29370fe-1d20-4fb4-9e58-c0013fecb80e",
+    "category": "Technical Interview",
+    "question": "Features of Java?",
+    "author_id": "337a836d-5db6-4cb6-aa29-d212cd339434",
+    "created_at": 1773737994359
+  },
+  {
+    "id": "48212a0e-640d-4b31-8272-fb20ab0be6b8",
+    "category": "Technical Interview",
+    "question": "What are the four piller of OOPS?",
+    "author_id": "90b73e7c-e741-4290-8021-adedd176490d",
+    "created_at": 1773000409614
+  }
+]

@@ -1,0 +1,35 @@
+[
+  {
+    "id": "00a3a840-c6d1-43ff-9916-42ab0715632c",
+    "title": "GIS",
+    "questions": 1,
+    "time": 2,
+    "difficulty": "Easy",
+    "badge": null,
+    "created_at": 1772999945244,
+    "author_id": null,
+    "category": null
+  },
+  {
+    "id": "e6266497-3877-4993-9956-bbb4a978acdb",
+    "title": "SQL",
+    "questions": 3,
+    "time": 1,
+    "difficulty": "Easy",
+    "badge": null,
+    "created_at": 1773764631000,
+    "author_id": "337a836d-5db6-4cb6-aa29-d212cd339434",
+    "category": "SQL"
+  },
+  {
+    "id": "cf2146f5-1cbf-41d0-b6a6-997a52203a21",
+    "title": "Internet & Web",
+    "questions": 5,
+    "time": 2,
+    "difficulty": "Easy",
+    "badge": null,
+    "created_at": 1773765445000,
+    "author_id": "337a836d-5db6-4cb6-aa29-d212cd339434",
+    "category": "Internet"
+  }
+]

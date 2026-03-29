@@ -1,0 +1,90 @@
+[
+  {
+    "id": "a8cf3827-e185-46b8-8df8-a049a3a565fc",
+    "auth_id": "834da39c-6f9a-4404-91ad-085aa398d05a",
+    "name": "Student Test",
+    "email": "student_test_sh_102@test.com",
+    "role": "student",
+    "created_at": 1773687734000,
+    "stats": {
+      "xpEarned": 0,
+      "quizScoreAvg": 0,
+      "videosWatched": 0,
+      "notesDownloaded": 0
+    },
+    "phone_number": "1234567890",
+    "department": "",
+    "roll_number": "S102",
+    "course": "",
+    "semester": "",
+    "faculty_id": null,
+    "specialization": null,
+    "admin_id": null
+  },
+  {
+    "id": "d7f41f86-ed58-491b-af13-8f82d2e7a625",
+    "auth_id": "56a985d3-0b4d-4734-b228-bef3ddf8f950",
+    "name": "Admin Test",
+    "email": "admin_test_sh_103@test.com",
+    "role": "admin",
+    "created_at": 1773687880000,
+    "stats": {
+      "xpEarned": 0,
+      "quizScoreAvg": 0,
+      "videosWatched": 0,
+      "notesDownloaded": 0
+    },
+    "phone_number": "",
+    "department": "",
+    "roll_number": null,
+    "course": null,
+    "semester": null,
+    "faculty_id": null,
+    "specialization": null,
+    "admin_id": ""
+  },
+  {
+    "id": "57ab2ce4-5b42-4d68-ac33-9dcd4997f6a1",
+    "auth_id": "337a836d-5db6-4cb6-aa29-d212cd339434",
+    "name": "Rani",
+    "email": "rani@gmail.com",
+    "role": "faculty",
+    "created_at": 1773687447000,
+    "stats": {
+      "xpEarned": 0,
+      "quizScoreAvg": 0,
+      "videosWatched": 0,
+      "notesDownloaded": 0
+    },
+    "phone_number": "1234567898",
+    "department": "IT",
+    "roll_number": "",
+    "course": "",
+    "semester": "",
+    "faculty_id": "",
+    "specialization": "Professor",
+    "admin_id": null
+  },
+  {
+    "id": "e1cbf3eb-41c7-484e-8fb3-6e5f982383ad",
+    "auth_id": "9763bd40-41c3-4522-851e-b3c231b269f7",
+    "name": "Sahil",
+    "email": "sahil@gmail.com",
+    "role": "student",
+    "created_at": 1773681708000,
+    "stats": {
+      "xpEarned": 220,
+      "quizScoreAvg": 0,
+      "videosWatched": 0,
+      "notesDownloaded": 0
+    },
+    "phone_number": "1234567898",
+    "department": "IT",
+    "roll_number": "52",
+    "course": "BSc.IT",
+    "semester": "6",
+    "faculty_id": null,
+    "specialization": null,
+    "admin_id": null
+  }
+]

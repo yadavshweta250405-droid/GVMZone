@@ -1,0 +1,106 @@
+[
+  {
+    "id": "c086564c-11e7-465b-87c2-33f60e44bedd",
+    "quiz_id": "e6266497-3877-4993-9956-bbb4a978acdb",
+    "question": "SQL stand for_________?",
+    "options": [
+      "Structured Query Language",
+      "Simple Query Language",
+      "Structure Query Language",
+      " None of these"
+    ],
+    "correct_answer": 0,
+    "created_at": 1773764631000
+  },
+  {
+    "id": "9af5edc9-0970-493c-8b96-1e16ea2d7352",
+    "quiz_id": "e6266497-3877-4993-9956-bbb4a978acdb",
+    "question": "For filtering the data which clause is use?",
+    "options": [
+      "From",
+      "Goin",
+      "Select",
+      "Where"
+    ],
+    "correct_answer": 0,
+    "created_at": 1773764631000
+  },
+  {
+    "id": "646d51a7-e0ad-4d28-944c-d3358d0e988e",
+    "quiz_id": "e6266497-3877-4993-9956-bbb4a978acdb",
+    "question": "DDL stand for______?",
+    "options": [
+      "Data Defination Language",
+      "Defination Data Language",
+      "Data Differentiate language",
+      "none of these"
+    ],
+    "correct_answer": 0,
+    "created_at": 1773764631000
+  },
+  {
+    "id": "adbd42bb-2d00-4e62-b6af-b3781d73237d",
+    "quiz_id": "cf2146f5-1cbf-41d0-b6a6-997a52203a21",
+    "question": "1. HTTP stands for:",
+    "options": [
+      "Hyper Text Transfer Protocol",
+      "High Transfer Text Protocol",
+      "Hyper Transfer Text Program",
+      "High Text Transfer Protocol"
+    ],
+    "correct_answer": 0,
+    "created_at": 1773765446000
+  },
+  {
+    "id": "c9b8d6e2-2c44-40ed-8a0b-66abb3925dd7",
+    "quiz_id": "cf2146f5-1cbf-41d0-b6a6-997a52203a21",
+    "question": "2. Internet is:",
+    "options": [
+      "Network of computers",
+      "Type of keyboard",
+      "Type of printer",
+      "Type of printer"
+    ],
+    "correct_answer": 0,
+    "created_at": 1773765446000
+  },
+  {
+    "id": "e5fc9eda-9f95-40a8-a2af-5e01f114d044",
+    "quiz_id": "cf2146f5-1cbf-41d0-b6a6-997a52203a21",
+    "question": "3. Which is a web browser?",
+    "options": [
+      "Chrome",
+      "Firefox",
+      "Edge",
+      "All of the above"
+    ],
+    "correct_answer": 3,
+    "created_at": 1773765446000
+  },
+  {
+    "id": "7f4b6cf7-54cb-4ef9-b36c-d6f0fa9ae59b",
+    "quiz_id": "cf2146f5-1cbf-41d0-b6a6-997a52203a21",
+    "question": "4. A website is:",
+    "options": [
+      "Computer device",
+      "Internet cable",
+      "Collection of web pages",
+      "Software program"
+    ],
+    "correct_answer": 2,
+    "created_at": 1773765446000
+  },
+  {
+    "id": "373eedcf-2afe-4eed-906c-030f66be365f",
+    "quiz_id": "cf2146f5-1cbf-41d0-b6a6-997a52203a21",
+    "question": "5. Google is a:",
+    "options": [
+      "Printer",
+      "Search engine",
+      "Keyboard",
+      "Monitor"
+    ],
+    "correct_answer": 1,
+    "created_at": 1773765446000
+  }
+]
